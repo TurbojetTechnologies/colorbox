@@ -1,5 +1,5 @@
 /*!
-	Colorbox 1.7.0
+	Colorbox 1.7.1
 	license: MIT
 	http://www.jacklmoore.com/colorbox
 */
@@ -550,7 +550,7 @@
 
 				// Key Bindings
 				$(document).on('keydown.' + prefix, function (e) {
-					var key = e.key;
+					var key = e.which;
 					if (open && settings.get('escKey') && key === 27) {
 						e.preventDefault();
 						publicMethod.close();

@@ -16,6 +16,10 @@ Released under the [MIT license](http://www.opensource.org/licenses/mit-license.
 
 ## Changelog:
 
+##### Version 1.7.1 - 2026/06/25
+
+* Fixed bug with keyboard left/right arrows and escape key
+
 ##### Version 1.7.0 - 2026/01/24
 
 * Update for compatibility with jQuery 4.
